@@ -1,7 +1,6 @@
 # Self-Learning and Improve
 
 I am a data science and engineering student at the Royal University of Phnom Penh (RUPP).
-This repo tracks my journey from beginner to internship-ready.
 
 ## Goal
 (Write 1-2 sentences in your own words.)
